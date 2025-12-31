@@ -1,0 +1,31 @@
+.wrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+.snowContainer {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.snowflake {
+  position: absolute;
+  top: -40px;
+  animation: fall linear infinite;
+  color: rgba(#6d74d6, $alpha: 0.5);
+
+}
+
+/* падіння */
+@keyframes fall {
+  from {
+    transform: translateY(-40px);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}
+
